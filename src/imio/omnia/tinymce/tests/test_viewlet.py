@@ -1,15 +1,13 @@
-# -*- coding: utf-8 -*-
 """Tests for TinyMCE config viewlet generation."""
 
-import json
-import unittest
-from unittest.mock import patch
-
+from imio.omnia.tinymce.testing import IMIO_OMNIA_TINYMCE_INTEGRATION_TESTING
 from plone import api
 from plone.app.testing import setRoles
 from plone.app.testing import TEST_USER_ID
+from unittest.mock import patch
 
-from imio.omnia.tinymce.testing import IMIO_OMNIA_TINYMCE_INTEGRATION_TESTING
+import json
+import unittest
 
 
 class TestOmniaConfigViewlet(unittest.TestCase):

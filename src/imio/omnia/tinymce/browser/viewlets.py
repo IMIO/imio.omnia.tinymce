@@ -1,9 +1,8 @@
-# -*- coding: utf-8 -*-
-import json
-
 from plone import api
 from plone.app.layout.viewlets.common import ViewletBase
 from plone.protect.authenticator import createToken
+
+import json
 
 
 class OmniaConfigViewlet(ViewletBase):

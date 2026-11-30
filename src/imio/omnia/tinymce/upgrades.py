@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """GenericSetup upgrade steps."""
 
 ENABLED_FEATURES_KEY = (

@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 from imio.omnia.tinymce.testing import IMIO_OMNIA_TINYMCE_ACCEPTANCE_TESTING
 from plone.app.testing import ROBOT_TEST_LEVEL
 from plone.testing import layered

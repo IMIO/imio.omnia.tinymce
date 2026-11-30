@@ -1,15 +1,12 @@
-# -*- coding: utf-8 -*-
+from imio.omnia.core.testing import IMIO_OMNIA_CORE_FIXTURE
 from plone.app.robotframework.testing import REMOTE_LIBRARY_BUNDLE_FIXTURE
-from plone.app.testing import (
-    applyProfile,
-    FunctionalTesting,
-    IntegrationTesting,
-    PloneSandboxLayer,
-)
+from plone.app.testing import applyProfile
+from plone.app.testing import FunctionalTesting
+from plone.app.testing import IntegrationTesting
+from plone.app.testing import PloneSandboxLayer
 from plone.testing import z2
 
 import imio.omnia.tinymce
-from imio.omnia.core.testing import IMIO_OMNIA_CORE_FIXTURE
 
 
 class ImioOmniaTinyMCELayer(PloneSandboxLayer):
