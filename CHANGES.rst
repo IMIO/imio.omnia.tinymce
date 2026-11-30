@@ -5,6 +5,14 @@ Changelog
 1.2 (unreleased)
 ----------------
 
+- Configure the package with plone.meta: generated ``tox.ini``, pre-commit
+  hooks, ``pyproject.toml`` and GitHub Actions workflows. The generated
+  ``test-matrix.yml`` (Plone 6.2, Python 3.12) replaces the
+  ``plone-package-test-gha.yml`` workflow. Add the Development Status
+  classifier, declare the license as ``GPL-2.0-only`` and point the project
+  URLs to GitHub.
+  [boulch]
+
 - OIA-30: Replace the ``make-accessible`` feature with ``structure-text``
   (« Structurer pour l'accessibilité ») and ``simplify-text``
   (« Faciliter la lecture »). An upgrade step replaces ``make-accessible``
