@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <layers>
-  <layer
-      name="imio.omnia.tinymce"
-      interface="imio.omnia.tinymce.interfaces.IImioOmniaTinyMCELayer"
-      />
+  <layer interface="imio.omnia.tinymce.interfaces.IImioOmniaTinyMCELayer"
+         name="imio.omnia.tinymce"
+  />
 </layers>

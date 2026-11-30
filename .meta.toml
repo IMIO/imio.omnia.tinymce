@@ -1,0 +1,60 @@
+# Generated from:
+# https://github.com/plone/meta/tree/2.x/src/plone/meta/default
+# See the inline comments on how to expand/tweak this configuration file
+[meta]
+template = "default"
+commit-id = "2.13.1"
+
+[gitignore]
+# devel/: mr.developer sources-dir of test_plone62.cfg
+# robot_*, /test_*/: outputs of the robot tests, which robotsuite writes in
+# the current directory
+extra_lines = """
+devel/
+htmlcov/
+robot_*
+/test_*/
+"""
+
+[pyproject]
+# omnia-tinymce.js: minified bundle of the @imiobe/omnia-tinymce npm package,
+# with its translations (nl, de...)
+codespell_skip = "*/browser/static/omnia-tinymce.js"
+# Development buildout, npm helper and agent notes, not shipped in the sdist
+check_manifest_ignores = """
+    "*.cfg",
+    ".coveragerc",
+    "CLAUDE.md",
+    "Makefile",
+"""
+
+[flake8]
+# docs/conf.py is the Sphinx stub: commented-out options and their imports
+extra_lines = """
+per-file-ignores =
+    docs/conf.py: E265,F401
+"""
+
+[tox]
+test_matrix = {"6.2" = ["3.14", "3.13", "3.12"]}
+constraints_files = {"6.2" = "https://dist.plone.org/release/6.2.3/constraints.txt"}
+test_environment_variables = """
+    TZ=UTC
+"""
+# The released imio.omnia.core (1.3) and imio.helpers (1.3.19) import
+# pkg_resources, which Plone 6.2 no longer ships: test against their plone62
+# branches (as test_plone62.cfg does) until they are released.
+test_deps_additional = """
+    imio.omnia.core @ git+https://github.com/IMIO/imio.omnia.core.git@plone62
+    imio.helpers @ git+https://github.com/IMIO/imio.helpers.git@plone62
+"""
+# plone/meta's shared workflows (circular, coverage...) run tox on Python 3.11,
+# and the tox environments without a pyXY factor take tox's own Python, which
+# python_requires (>=3.12) refuses: give them 3.12. The pyXY-ploneXY
+# environments keep the Python their factor gives.
+config_lines = """
+ignore_base_python_conflict = true
+"""
+testenv_options = """
+base_python = python3.12
+"""

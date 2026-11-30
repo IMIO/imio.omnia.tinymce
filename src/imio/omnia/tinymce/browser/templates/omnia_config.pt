@@ -1,7 +1,12 @@
-<script tal:define="config view/config_json"
+<script type="text/javascript"
+        tal:define="
+          config view/config_json;
+        "
         tal:condition="config"
-        tal:attributes="data-omnia-tinymce-config config"
-        type="text/javascript">
+        tal:attributes="
+          data-omnia-tinymce-config config;
+        "
+>
 (function() {
   window.omnia_tinymce_settings = JSON.parse(
     document.currentScript.getAttribute('data-omnia-tinymce-config')
