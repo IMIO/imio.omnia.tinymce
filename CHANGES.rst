@@ -5,6 +5,12 @@ Changelog
 1.2 (unreleased)
 ----------------
 
+- Drop Plone 6.1: the package supports Plone 6.2 and later. Remove the 6.1
+  classifier, ``test_plone61.cfg``, ``requirements_plone61.txt`` and
+  ``constraints_plone61.txt``. ``requirements.txt`` takes the content of
+  ``requirements-6.2.txt``.
+  [boulch]
+
 - Declare the packages the code imports in ``setup.py``. Remove
   ``plone.app.dexterity`` and the ``plone.app.contenttypes`` test
   requirement, which the package does not use.
