@@ -5,6 +5,9 @@ Changelog
 1.2 (unreleased)
 ----------------
 
+- Document the plone.meta tox environments in ``DEVELOP.rst``.
+  [boulch]
+
 - Fix the example robot test, which tox now runs (``zope-testrunner --all``):
   open the browser in a 1280 x 1024 window, so the login form's button is
   visible and clickable. Ignore the robot test outputs in git.
