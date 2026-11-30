@@ -5,6 +5,10 @@ Changelog
 1.2 (unreleased)
 ----------------
 
+- Support Python 3.13 and 3.14: add their classifiers and test Plone 6.2 on
+  them.
+  [boulch]
+
 - Drop Plone 6.1: the package supports Plone 6.2 and later. Remove the 6.1
   classifier, ``test_plone61.cfg``, ``requirements_plone61.txt`` and
   ``constraints_plone61.txt``. ``requirements.txt`` takes the content of
