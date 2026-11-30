@@ -7,9 +7,13 @@ commit-id = "2.13.1"
 
 [gitignore]
 # devel/: mr.developer sources-dir of test_plone62.cfg
+# robot_*, /test_*/: outputs of the robot tests, which robotsuite writes in
+# the current directory
 extra_lines = """
 devel/
 htmlcov/
+robot_*
+/test_*/
 """
 
 [pyproject]

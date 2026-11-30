@@ -5,6 +5,11 @@ Changelog
 1.2 (unreleased)
 ----------------
 
+- Fix the example robot test, which tox now runs (``zope-testrunner --all``):
+  open the browser in a 1280 x 1024 window, so the login form's button is
+  visible and clickable. Ignore the robot test outputs in git.
+  [boulch]
+
 - Support Python 3.13 and 3.14: add their classifiers and test Plone 6.2 on
   them.
   [boulch]

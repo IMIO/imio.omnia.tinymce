@@ -51,6 +51,8 @@ local.cfg
 
 devel/
 htmlcov/
+robot_*
+/test_*/
 
 ##
 # Add extra configuration options in .meta.toml:
