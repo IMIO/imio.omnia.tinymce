@@ -5,6 +5,11 @@ Changelog
 1.2 (unreleased)
 ----------------
 
+- Declare the packages the code imports in ``setup.py``. Remove
+  ``plone.app.dexterity`` and the ``plone.app.contenttypes`` test
+  requirement, which the package does not use.
+  [boulch]
+
 - Apply the plone.meta pre-commit hooks (pyupgrade, isort, black, zpretty).
   Remove two unused imports.
   [boulch]

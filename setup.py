@@ -44,15 +44,25 @@ setup(
         # -*- Extra requirements: -*-
         "z3c.jbot",
         "plone.api>=1.8.4",
-        "plone.app.dexterity",
         "imio.omnia.core",
+        "collective.z3cform.datagridfield",
+        "plone.app.layout",
+        "plone.app.registry",
+        "plone.autoform",
+        "plone.protect",
+        "plone.registry",
+        "plone.z3cform",
+        "Products.CMFPlone",
+        "Products.GenericSetup",
+        "Zope",
     ],
     extras_require={
         "test": [
             "plone.app.testing",
             "plone.testing>=5.0.0",
-            "plone.app.contenttypes",
             "plone.app.robotframework[debug]",
+            "plone.browserlayer",
+            "robotsuite",
         ],
     },
     entry_points="""
