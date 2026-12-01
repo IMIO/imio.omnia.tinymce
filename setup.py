@@ -45,7 +45,7 @@ setup(
         # -*- Extra requirements: -*-
         "z3c.jbot",
         "plone.api>=1.8.4",
-        "imio.omnia.core",
+        "imio.omnia.core>=2.0",
         "collective.z3cform.datagridfield",
         "plone.app.layout",
         "plone.app.registry",

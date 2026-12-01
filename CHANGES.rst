@@ -5,7 +5,9 @@ Changelog
 2.1 (unreleased)
 ----------------
 
-- Nothing changed yet.
+- Fix CICD : Require ``imio.omnia.core >= 2.0``, its first release for Plone 6.2, and
+  test against it instead of its deleted ``plone62`` branch, which broke tox.
+  [boulch]
 
 
 2.0 (2026-12-01)
