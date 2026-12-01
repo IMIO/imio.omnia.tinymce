@@ -2,7 +2,7 @@ Changelog
 =========
 
 
-1.2 (unreleased)
+2.0 (2026-12-01)
 ----------------
 
 - Document the plone.meta tox environments in ``DEVELOP.rst``.
